@@ -1,0 +1,17 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Local data and experiment history
+data/experiment_history.json
+
+# Temporary files
+*.log
+.DS_Store
+test_mongodb.py
